@@ -1,0 +1,50 @@
+"use client";
+
+import { useEffect } from "react";
+import Lenis from "lenis";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
+
+export function SmoothScrollProvider({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  useEffect(() => {
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    const isFinePointer = window.matchMedia("(pointer: fine)").matches;
+    const isDesktop = window.innerWidth >= 1024;
+
+    if (prefersReducedMotion || !isFinePointer || !isDesktop) {
+      return;
+    }
+
+    const lenis = new Lenis({
+      duration: 1.0,
+      smoothWheel: true,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    });
+
+    const onScroll = () => ScrollTrigger.update();
+    lenis.on("scroll", onScroll);
+
+    const tick = (time: number) => {
+      lenis.raf(time * 1000);
+    };
+
+    gsap.ticker.add(tick);
+    gsap.ticker.lagSmoothing(0);
+
+    return () => {
+      gsap.ticker.remove(tick);
+      lenis.off("scroll", onScroll);
+      lenis.destroy();
+    };
+  }, []);
+
+  return <>{children}</>;
+}

@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# AGENTS
+.agents/
+
+# PRODUCT DOCS
+PRD.md
+TECH_STACK.md
+ARCHITECTURE.md
+TASKS.md
+DESIGN.md
