@@ -37,12 +37,12 @@ Dashboard ini dibuat untuk memenuhi tugas **Visualisasi Data Berbasis Web** deng
 ## Screenshot Dashboard
 
 ### Tampilan Desktop (Full Page)
-[./screenshots/desktop-1.png]
+[./src/app/desktop-1.png]
 
 ### Tampilan Smartphone
 | Peta & KPI | Grafik (FRP, Pie & Bar) | Tabel Provinsi |
 | :---: | :---: | :---: |
-| <img src="./screenshots/01-peta-kpi.jpeg" width="240" alt="Mobile Peta dan KPI" /> | <img src="./screenshots/02-grafik.jpeg" width="240" alt="Mobile Grafik" /> | <img src="./screenshots/03-tabel.jpeg" width="240" alt="Mobile Tabel Provinsi" /> |
+| <img src="./src/app/01-peta-kpi.jpeg" width="240" alt="Mobile Peta dan KPI" /> | <img src="./src/app/02-grafik.jpeg" width="240" alt="Mobile Grafik" /> | <img src="./src/app/03-tabel.jpeg" width="240" alt="Mobile Tabel Provinsi" /> |
 
 ## Teknologi yang Digunakan
 - **Next.js (App Router)**, **React**, & **TypeScript**
