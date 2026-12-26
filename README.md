@@ -37,7 +37,7 @@ Dashboard ini dibuat untuk memenuhi tugas **Visualisasi Data Berbasis Web** deng
 ## Screenshot Dashboard
 
 ### Tampilan Desktop (Full Page)
-[./src/app/desktop-1.png]
+<img src="./src/app/desktop-1.png" />
 
 ### Tampilan Smartphone
 | Peta & KPI | Grafik (FRP, Pie & Bar) | Tabel Provinsi |
