@@ -1,13 +1,10 @@
 # Dashboard Titik Api Karhutla Indonesia (2012–2026)
 
-## **Nama : Hendwi Saputra**
-## **NIM  : 2311102218**
-
 Aplikasi visualisasi data berbasis web untuk memantau dan menganalisis sebaran, tren waktu, intensitas panas, dan proporsi titik api (*hotspot*) kebakaran hutan dan lahan (karhutla) di 34 provinsi Indonesia periode Januari 2012 hingga November 2026.
 
 ## Link Deployment & Repository
-- **Live Demo (Vercel):** [https://GANTI-DENGAN-URL-VERCEL.vercel.app](https://GANTI-DENGAN-URL-VERCEL.vercel.app)
-- **Repository GitHub:** [https://github.com/hendwisptr/GANTI-NAMA-REPO](https://github.com/hendwisptr/GANTI-NAMA-REPO)
+- **Live Demo (Vercel):** [https://dashboard-karhutla-eta.vercel.app](https://dashboard-karhutla-eta.vercel.app)
+- **Repository GitHub:** [https://github.com/hendwisptr/dashboard-karhutla](https://github.com/hendwisptr/dashboard-karhutla)
 
 ## Tujuan Dashboard
 Dashboard ini dibuat untuk memenuhi tugas **Visualisasi Data Berbasis Web** dengan tujuan menyajikan data historis karhutla Indonesia dalam satu halaman antarmuka yang informatif, interaktif, dan responsif (nyaman diakses melalui desktop maupun smartphone) tanpa perlu menjalankan aplikasi secara lokal.
@@ -27,26 +24,25 @@ Dashboard ini dibuat untuk memenuhi tugas **Visualisasi Data Berbasis Web** deng
 
 ## Penjelasan Visualisasi
 1. **Peta Interaktif Indonesia (Choropleth 34 Provinsi)**
-   Menampilkan sebaran intensitas titik api di seluruh provinsi Indonesia dengan skala warna rendah hingga tinggi. Tiga provinsi tertinggi disorot dengan penanda visual khusus. Pengguna dapat mengarahkan kursor (atau mengetuk di smartphone) untuk melihat detail angka, melakukan *zoom/reset*, dan mengklik provinsi untuk menyaring seluruh data di dashboard.
+   Menampilkan sebaran intensitas titik api di seluruh provinsi Indonesia dengan skala warna rendah hingga puncak. Tiga provinsi tertinggi disorot dengan penanda visual khusus. Pengguna dapat mengarahkan kursor (atau mengetuk di smartphone) untuk melihat detail angka, melakukan *zoom/reset*, dan mengklik provinsi untuk menyaring seluruh grafik serta tabel.
 2. **Line Chart — Tren Titik Api Tahunan / Bulanan (`Chart.js`)**
    Menampilkan perubahan jumlah titik api (atau total intensitas **FRP** dalam MW melalui tombol *toggle*) dari tahun 2012 hingga 2026. Saat satu tahun tertentu dipilih pada filter, grafik otomatis beralih menampilkan pola bulanan (Januari–Desember).
 3. **Pie Chart — Proporsi Titik Api per Wilayah (`Chart.js`)**
-   Menunjukkan komposisi distribusi titik api di enam wilayah pulau besar Indonesia (Kalimantan, Sumatra, Papua & Maluku, Bali & Nusa Tenggara, Sulawesi, dan Jawa). Ketika satu wilayah atau provinsi difilter, grafik otomatis berganti menampilkan proporsi titik api *high confidence* dibandingkan nominal/rendah.
-4. **Bar Chart — Top 10 Provinsi Titik Api Tertinggi (`Chart.js`)**
-   Membandingkan jumlah titik api antarprovinsi dalam bentuk diagram batang horizontal agar peringkat wilayah rawan mudah dibaca.
-5. **Tabel Ringkasan Provinsi**
-   Menyajikan rincian angka tiap provinsi (`Titik Api`, `High Confidence`, `Total FRP`, dan persentase porsi) yang dapat diurutkan per kolom dan aman digulir secara horizontal di layar smartphone.
+   Menunjukkan komposisi distribusi titik api di enam wilayah pulau besar Indonesia (Kalimantan, Sumatra, Maluku & Papua, Bali & Nusa Tenggara, Sulawesi, dan Jawa). Ketika satu wilayah atau provinsi difilter, grafik otomatis berganti menampilkan proporsi titik api *high confidence* dibandingkan nominal/rendah.
+4. **Bar Chart — Perbandingan Top 10 Provinsi Titik Api Tertinggi (`Chart.js`)**
+   Membandingkan jumlah titik api antarprovinsi dalam bentuk diagram batang horizontal agar peringkat wilayah rawan mudah dibaca dan dapat diklik untuk memfokuskan data provinsi.
+5. **Tabel Ringkasan Data per Provinsi**
+   Menyajikan rincian angka tiap provinsi (`Titik Api`, `High Confidence`, `% High`, dan `Total FRP`), lengkap dengan pencarian provinsi/wilayah, pengurutan kolom, serta gulir horizontal yang aman di layar smartphone.
 
 ## Screenshot Dashboard
 
-### Tampilan Desktop
-[./screenshots/desktop-1.png]
-[./screenshots/desktop-2.png]
+### Tampilan Desktop (Full Page)
+[./screenshots/desktop-1.jpg]
 
 ### Tampilan Smartphone
-| Peta & KPI | Grafik |
-| :---: | :---: |
-| <img src="./screenshots/mobile-1.png" width="260" alt="Mobile Peta" /> | <img src="./screenshots/mobile-2.png" width="260" alt="Mobile Grafik" /> |
+| Peta & KPI | Grafik (FRP, Pie & Bar) | Tabel Provinsi |
+| :---: | :---: | :---: |
+| <img src="./screenshots/01-peta-kpi.jpg" width="240" alt="Mobile Peta dan KPI" /> | <img src="./screenshots/02-grafik.jpg" width="240" alt="Mobile Grafik" /> | <img src="./screenshots/03-tabel.jpeg" width="240" alt="Mobile Tabel Provinsi" /> |
 
 ## Teknologi yang Digunakan
 - **Next.js (App Router)**, **React**, & **TypeScript**
